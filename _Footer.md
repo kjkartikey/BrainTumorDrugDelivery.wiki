@@ -12,5 +12,6 @@ In this project, realistic heterogeneous nature of human brain tumour has been t
 
 Then, all the cases were compared to analyse the effects of combination treatment as well as that due to introduction of nanoparticles. Since the study was conducted in realistic heterogeneous medium of brain tumour, its effects were also analysed.
 
+![](https://github.com/kjkartikey/BrainTumorDrugDelivery/blob/main/Images/ktrans.png)
 
 ***
