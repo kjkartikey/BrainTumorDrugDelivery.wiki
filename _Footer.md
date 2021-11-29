@@ -14,26 +14,3 @@ Then, all the cases were compared to analyse the effects of combination treatmen
 
 
 ***
-Mathematical Model
-The tumour and its surrounding tissue are treated as porous media. Each point in this media has three compartments namely extracellular space (ECS), intracellular space (ICS) and blood vessels.
-
-Interstitial fluid pressure (IFP) is calculated through continuity equation expressed as:
-, At infusion site								         (1a)
-, At all other sites			         (1b)
-where, , Q is infusion rate Vinf is infusion voxel volume.
-Here stands for rate transfer constant between plasma and extracellular space. The first term on right hand side of Eq. (1) represents the source term due to tissue vasculature. A voxelized has been incorporated into the model to simulate the heterogeneous environment of the tumour. The values were normalized by average values () to scale the fluid filtration rate per unit volume in the continuity equation. The second term corresponds to sink term due to lymphatic vessels. These source and sink terms come from Starling’s law 
-
-Interstitial fluid velocity (IFV) is calculated through Darcy’s law, which is most commonly used for steady state transport of incompressible flow in porous media. It is expressed as:
-												 (2)
-
-The accumulation of free drugs in ECS is determined by release from liposomes, diffusion and convection in interstitial fluid flow, blood drainage, binding with proteins, and enzymatic and non-enzymatic reactions. Therefore, the availability of free drugs can be calculated by: 
- 					           (3)
-where,  is the apparent velocity of interstitial fluid.  is the free drug apparent diffusivity in the interstitial fluid.   is the apparent elimination rate. is volume fraction of extra cellular space and is  volume fraction of intracellular space  is the free drug elimination rate due to enzymatic and non-enzymatic reactions.  b is the blood drainage rate, contributed by the vascular permeability.  is a parameter that depends on the drug binding with proteins and partitioning among each tissue compartment.
-
-The bioavailability of bevacizumab in tissue ECS is determined by diffusion and convection in the interstitial fluid and elimination and is expressed as:
- 							 (4)
-where, 
-
-The Anti-angiogenic effect induced by bevacizumab can be described by:
-								 (5)
-where, φ is the variation scale of microvascular density. 
